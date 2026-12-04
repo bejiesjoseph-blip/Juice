@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "juice",
+  "compatibility_date": "2025-01-01",
+  // Next.js is exported as static HTML into ./out (see next.config.mjs)
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
